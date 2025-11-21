@@ -1,11 +1,4 @@
 # Understanding Python `@dataclass` Decorator
-
-**For:** RA4_Compiladores Team
-**Topic:** Why we use `@dataclass` in TAC instruction classes
-**Date:** 2025-11-21
-
----
-
 ## What is `@dataclass`?
 
 `@dataclass` is a Python **decorator** (introduced in Python 3.7) that **automatically generates common methods** for classes that primarily store data.
